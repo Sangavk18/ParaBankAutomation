@@ -53,3 +53,4 @@ public class RegisterLoginTest extends BaseTest {
                 "Login failed - Accounts Overview not visible");
     }
 }
+
